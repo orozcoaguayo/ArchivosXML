@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchivosXML", "ArchivosXML\ArchivosXML.csproj", "{677EDC12-E0DD-48FE-8E5E-0507361C65F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{677EDC12-E0DD-48FE-8E5E-0507361C65F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{677EDC12-E0DD-48FE-8E5E-0507361C65F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{677EDC12-E0DD-48FE-8E5E-0507361C65F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{677EDC12-E0DD-48FE-8E5E-0507361C65F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D8B4536-B674-45D0-87C2-9AB883D28A86}
+	EndGlobalSection
+EndGlobal
